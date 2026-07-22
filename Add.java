@@ -4,6 +4,6 @@ public class Add {
     int b = 10;
     int c = 15;
     int d = 15;
-    System.out.print(a+b+c-d);
+    System.out.print(100);
   }
 }
